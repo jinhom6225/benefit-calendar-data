@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-15T01:00:00Z",
+  "generatedAt": "2026-12-01T11:00:00Z",
   "programs": [
     {
       "id": "hope1",
@@ -202,10 +202,10 @@
     {"id": "youthSaving-2026-1", "programId": "youthSaving", "label": "2026년 모집", "status": "closed", "start": "2026-05-04", "end": "2026-05-20", "expectedMonth": null, "sourceUrl": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060", "lastChecked": "2026-11-15"},
     {"id": "youthSaving-2027-1", "programId": "youthSaving", "label": "2027년 모집", "status": "expected", "start": null, "end": null, "expectedMonth": "2027-05", "referenceWindow": {"start": "2026-05-04", "end": "2026-05-20"}, "sourceUrl": "https://hope.welfareinfo.or.kr/pds/GuideLine.pdf", "lastChecked": "2026-11-15", "note": "2027 지침이 나오면 확정돼요."},
 
-    {"id": "energyVoucher-2026-1", "programId": "energyVoucher", "label": "2026년 신청", "status": "confirmed", "start": "2026-06-15", "end": "2026-12-31", "expectedMonth": null, "sourceUrl": "https://www.energyv.or.kr/info/apl_info.do", "lastChecked": "2026-11-15"},
+    {"id": "energyVoucher-2026-1", "programId": "energyVoucher", "label": "2026년 신청", "status": "confirmed", "start": "2026-06-15", "end": "2026-12-31", "expectedMonth": null, "sourceUrl": "https://www.energyv.or.kr/info/apl_info.do", "lastChecked": "2026-12-01"},
     {"id": "energyVoucher-2027-1", "programId": "energyVoucher", "label": "2027년 신청", "status": "expected", "start": null, "end": null, "expectedMonth": "2027-06", "referenceWindow": {"start": "2026-06-15", "end": "2026-12-31"}, "sourceUrl": "https://www.energyv.or.kr/info/apl_info.do", "lastChecked": "2026-11-15", "note": "공식 안내가 나오면 확정돼요."},
 
-    {"id": "cultureCard-2026-1", "programId": "cultureCard", "label": "2026년 발급", "status": "confirmed", "start": "2026-02-02", "end": "2026-11-30", "endTime": "18:00", "expectedMonth": null, "sourceUrl": "https://www.mnuri.kr/notice/userNotice/detail.do?nttId=43151", "lastChecked": "2026-11-15", "note": "마감일은 18시까지예요. 지역 예산이 떨어지면 일찍 끝날 수 있어요."},
+    {"id": "cultureCard-2026-1", "programId": "cultureCard", "label": "2026년 발급", "status": "closed", "start": "2026-02-02", "end": "2026-11-30", "endTime": "18:00", "expectedMonth": null, "sourceUrl": "https://www.mnuri.kr/notice/userNotice/detail.do?nttId=43151", "lastChecked": "2026-12-01", "note": "마감일은 18시까지예요. 지역 예산이 떨어지면 일찍 끝날 수 있어요."},
     {"id": "cultureCard-2027-1", "programId": "cultureCard", "label": "2027년 발급", "status": "expected", "start": null, "end": null, "expectedMonth": "2027-02", "referenceWindow": {"start": "2026-02-02", "end": "2026-11-30"}, "sourceUrl": "https://www.mnuri.kr/notice/userNotice/detail.do?nttId=43151", "lastChecked": "2026-11-15", "note": "공식 안내가 나오면 확정돼요."}
   ]
 }
